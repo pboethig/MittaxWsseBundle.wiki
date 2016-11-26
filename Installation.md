@@ -11,3 +11,13 @@
 
 ###usage
 
+
+
+All Requests are secured with a X-WSSE Header. Generate a X-WSSE Header:
+
+```php 
+$path = http://<yourdomain>'/wsse/adminusername';
+$response = $this->_requestClient->request('GET', $path, $this->_wsseHeaderOptions);
+$response = (string)$response->getBody();
+
+```
