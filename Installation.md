@@ -18,7 +18,7 @@ All Requests are secured with a X-WSSE Header. Generate a X-WSSE Header:
 $client = $this->container->get('mittax_wsse.client.service.http.request');
 
 //API Url you want to call
-$uri = http://<yourdomain>'/wsse/username';
+$uri = 'http://<yourdomain>/wsse/username';
 
 //the username who wants to access. (Must exists in your user database)
 $username = 'yourusername';
