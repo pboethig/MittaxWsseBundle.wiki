@@ -44,6 +44,7 @@ This will output your headerstring like that.
 Put that Headerstring with a Headervariable X-WSSE on your request (Postman for instance) 
 
 ###define firewall rules
+app/config/comfig.yml
 
 By Default FOS_Userbundle is used with following configuration:
 ```yaml 
