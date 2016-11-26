@@ -24,7 +24,7 @@ $uri = 'http://<yourdomain>/wsse/username';
 $username = 'yourusername';
 
 //the wsse header to consume secured api
-$headerOptions = $client->getWsseHeaderRequestOtionsByUsername($this->_adminuser);
+$headerOptions = $client->getWsseHeaderRequestOtionsByUsername($username);
 
 //your serverresponse
 $response = $client->request('GET', $uri, $headerOptions);
