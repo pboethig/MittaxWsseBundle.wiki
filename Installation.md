@@ -12,7 +12,7 @@
 #usage
 ## Consume a WSSE secured api method.
 
-All Requests are secured with a X-WSSE Header. Generate a X-WSSE Header:
+After installation all defined firewallrules requests are secured with a X-WSSE Header. Generate a X-WSSE Header:
 
 ```php 
 //your clientobject
@@ -37,3 +37,4 @@ $response = (string)$response->getBody();
 ### open a terminal to your projectroot
 ```php bin/console mittax:wsse:generate-header```
 
+###define firewall rules
