@@ -44,3 +44,11 @@ This will output your headerstring like that.
 Put that Headerstring with a Headervariable X-WSSE on your request (Postman for instance) 
 
 ###define firewall rules
+
+By Default FOS_Userbundle is used with following configuration:
+```yaml 
+fos_user:
+    db_driver: orm # other valid values are 'mongodb', 'couchdb' and 'propel'
+    firewall_name: wsse_secured
+    user_class: Mittax\WsseBundle\Entity\User //you can use the default fos_user implementation, the mittax entity or your own entityclass
+```
