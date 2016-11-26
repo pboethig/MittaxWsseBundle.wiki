@@ -41,12 +41,12 @@ This will output your headerstring like that.
 
 ```UsernameToken Username="mittax", PasswordDigest="ZWQ0MWRiMGFhODhlYTI0M2FlMGZiNDk4NzY5MWNjMmJhMDcyN2ZmZmQ4YTE1YTVhYTAxMTkzMjkxNTYxYWYwM2Y3YjMyZmVhYjJmMjBjNWM4ODFiYjliYzBiZDgxMjE0ZWUyYmUzYjFiODg5MmJmN2I2NTI2ZTk0NDZmNDM3ZDI=", Nonce="MTMyNTgzYTFjNDMxOWJlOA==", Created="2016-11-26T23:35:31+0000"```
 
-Put that Headerstring with a Headervariable X-WSSE on your request (Postman for instance) 
+Put that headerstring with a headervariable X-WSSE on your request (Postman for instance) 
 
 ###define firewall rules
 app/config/comfig.yml
 
-By Default FOS_Userbundle is used with following configuration:
+By default FOS_Userbundle is used with following configuration:
 ```yaml 
 fos_user:
     db_driver: orm # other valid values are 'mongodb', 'couchdb' and 'propel'
