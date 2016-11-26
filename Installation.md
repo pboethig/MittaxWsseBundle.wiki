@@ -11,13 +11,24 @@
 
 ###usage
 
-
-
 All Requests are secured with a X-WSSE Header. Generate a X-WSSE Header:
 
 ```php 
-$path = http://<yourdomain>'/wsse/adminusername';
-$response = $this->_requestClient->request('GET', $path, $this->_wsseHeaderOptions);
-$response = (string)$response->getBody();
+//your clientobject
+$client = $this->container->get('mittax_wsse.client.service.http.request');
 
+//API Url you want to call
+$uri = http://<yourdomain>'/wsse/username';
+
+//the username who wants to access. (Must exists in your user database)
+$username = 'yourusername';
+
+//the wsse header to consume secured api
+$headerOptions = $client->getWsseHeaderRequestOtionsByUsername($this->_adminuser);
+
+//your serverresponse
+$response = $client->request('GET', $uri, $headerOptions);
+$response = (string)$response->getBody();
 ```
+
+
