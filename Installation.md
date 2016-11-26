@@ -9,7 +9,8 @@
 ### composer:
 ```composer require mittax/wsse-bundle```
 
-###usage
+#usage
+## Consume a WSSE secured api method.
 
 All Requests are secured with a X-WSSE Header. Generate a X-WSSE Header:
 
@@ -29,6 +30,10 @@ $headerOptions = $client->getWsseHeaderRequestOtionsByUsername($username);
 //your serverresponse
 $response = $client->request('GET', $uri, $headerOptions);
 $response = (string)$response->getBody();
+
 ```
 
+##generate a wsse header directly on a commandline
+### open a terminal to your projectroot
+```php bin/console mittax:wsse:generate-header```
 
