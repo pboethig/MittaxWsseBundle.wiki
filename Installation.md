@@ -87,8 +87,8 @@ security:
           wsse:      { lifetime: 60 }
 ```
 
-## configure your security wsse layer. Try to move the vendor config to your config
-src/vendor/mittax/wsse-bundle/Resources/config.yml
+## configure your security wsse layer.
+app/config/parameter.yml
 
 ```yaml
 #configure the wsse
